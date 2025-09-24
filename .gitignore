@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Production
+build/
+
+# Environment variables
+.env*
+
+# Cache
+.cache/
+.npm
+.eslintcache
+
+# OS files
+.DS_Store
+*.log
+
+# Vercel
+.vercel/
+
+# Other
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
